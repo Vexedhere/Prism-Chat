@@ -6,3 +6,36 @@
 .message-enter{animation:message-in .24s cubic-bezier(.2,.8,.2,1) both}.modal-enter{animation:modal-in .22s ease-out both}.toast-enter{animation:toast-in .2s ease-out both}@keyframes message-in{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes modal-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes toast-in{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
 
 .message-bubble{position:relative}.heart-burst{position:absolute;z-index:2;left:50%;top:50%;font-size:64px;line-height:1;color:#ff83a8;text-shadow:0 5px 30px #ff4e8b80;pointer-events:none;animation:heart-burst .72s cubic-bezier(.18,.8,.25,1) both}@keyframes heart-burst{0%{opacity:0;transform:translate(-50%,-35%) scale(.2) rotate(-18deg)}35%{opacity:1;transform:translate(-50%,-70%) scale(1.25) rotate(8deg)}100%{opacity:0;transform:translate(-50%,-150%) scale(.8) rotate(0)}}@media(max-width:650px){.message-tools{opacity:1}}
+
+
+/* PRISM LIQUID GLASS — Aurora glass system */
+:root{color-scheme:dark;--muted:#a4b2c7;--line:rgba(190,220,255,.16);--glass:rgba(17,29,48,.42);--violet:#8bd8ff;--pink:#b7a7ff}
+body{background:#050b16}
+.app-shell{background:radial-gradient(ellipse at 12% 8%,rgba(31,116,161,.28),transparent 36%),radial-gradient(ellipse at 88% 88%,rgba(115,83,190,.24),transparent 38%),radial-gradient(ellipse at 55% 45%,#101b31 0%,#07101d 55%,#040812 100%)}
+.auth-shell{background:radial-gradient(ellipse at 12% 15%,rgba(39,129,172,.3),transparent 38%),radial-gradient(ellipse at 90% 80%,rgba(126,89,195,.25),transparent 40%),#050b16}
+.aurora{opacity:.28;filter:blur(125px);mix-blend-mode:screen}.a1{background:#39c6ee}.a2{background:#9b78ff}
+.glass{background:linear-gradient(135deg,rgba(255,255,255,.14),rgba(255,255,255,.035) 42%,rgba(122,174,226,.045)),linear-gradient(145deg,rgba(20,42,67,.66),rgba(9,18,34,.62));backdrop-filter:blur(42px) saturate(220%);-webkit-backdrop-filter:blur(42px) saturate(220%);border:1px solid rgba(205,231,255,.2);box-shadow:0 24px 90px rgba(0,0,0,.34),inset 0 1px 0 rgba(255,255,255,.19),inset 0 -1px 0 rgba(255,255,255,.035)}
+.sidebar,.chat-panel{border-radius:28px}
+.sidebar{background:linear-gradient(155deg,rgba(255,255,255,.12),rgba(255,255,255,.025) 35%,rgba(32,74,108,.11)),rgba(8,20,36,.58)}
+.chat-panel{background:linear-gradient(145deg,rgba(255,255,255,.095),rgba(255,255,255,.018) 35%,rgba(82,123,183,.07)),rgba(7,17,31,.56)}
+.brand-mark{background:linear-gradient(145deg,#e2fbff,#7fdcff 45%,#a58aff);box-shadow:0 8px 35px rgba(88,205,255,.28),inset 0 1px 0 #fff}
+.brand-lockup span,.auth-kicker,.stories-heading button,.sender-name{color:#9bdfff}
+.side-search,.composer,.people-results,.conversation-date span,.floating-note,.google-btn,.auth-form input,.auth-form textarea,.info-panel input,.info-panel textarea,.modal input,.modal textarea{background:rgba(225,242,255,.065);border-color:rgba(196,225,255,.18);backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%)}
+.chat-row{border-color:transparent}.chat-row:hover{background:rgba(197,231,255,.075);border-color:rgba(190,225,255,.1)}.chat-row.active{background:linear-gradient(110deg,rgba(81,193,239,.18),rgba(154,132,255,.12));border-color:rgba(148,220,255,.27);box-shadow:inset 0 1px rgba(255,255,255,.1)}
+.chat-header{border-color:rgba(196,225,255,.13);background:linear-gradient(90deg,rgba(255,255,255,.035),transparent)}
+.message-bubble{background:linear-gradient(145deg,rgba(216,239,255,.13),rgba(145,181,221,.055)),rgba(20,39,61,.62);border:1px solid rgba(207,231,255,.16);backdrop-filter:blur(24px) saturate(190%);-webkit-backdrop-filter:blur(24px) saturate(190%);box-shadow:0 12px 30px rgba(0,0,0,.16),inset 0 1px rgba(255,255,255,.11)}
+.mine .message-bubble{background:linear-gradient(140deg,rgba(91,198,239,.42),rgba(124,112,224,.42)),rgba(36,62,95,.72);border-color:rgba(192,239,255,.28);color:#f4fbff;box-shadow:0 10px 35px rgba(42,156,205,.13),inset 0 1px rgba(255,255,255,.2)}
+.composer-wrap{background:linear-gradient(180deg,rgba(9,22,38,.12),rgba(7,17,31,.58));backdrop-filter:blur(34px) saturate(190%);-webkit-backdrop-filter:blur(34px) saturate(190%);border-color:rgba(196,225,255,.14)}
+.composer{border-radius:20px;min-height:58px;background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.035)),rgba(13,30,49,.68);box-shadow:inset 0 1px rgba(255,255,255,.14),0 12px 35px rgba(0,0,0,.15)}
+.composer:focus-within{border-color:rgba(107,214,255,.55);box-shadow:0 0 0 4px rgba(89,196,239,.1),inset 0 1px rgba(255,255,255,.18)}
+.send-btn,.primary-btn{background:linear-gradient(135deg,#d8f8ff,#76d6f7 48%,#a99aff);color:#081522;box-shadow:0 9px 35px rgba(92,197,239,.24),inset 0 1px rgba(255,255,255,.85)}
+.primary-btn{border-radius:15px}
+.welcome-orb,.orb-core{background:linear-gradient(145deg,#e6fcff,#7bdcff 48%,#9d8aff);box-shadow:0 0 100px rgba(87,203,244,.34),inset 0 2px rgba(255,255,255,.9)}
+.info-panel,.modal{background:linear-gradient(145deg,rgba(255,255,255,.15),rgba(255,255,255,.035)),rgba(9,23,41,.88);backdrop-filter:blur(38px) saturate(210%);-webkit-backdrop-filter:blur(38px) saturate(210%);border:1px solid rgba(200,230,255,.2);box-shadow:0 25px 90px rgba(0,0,0,.48),inset 0 1px rgba(255,255,255,.16)}
+.modal-backdrop{background:rgba(2,8,18,.68);backdrop-filter:blur(20px)}
+.story-viewer{background:rgba(3,9,19,.94);backdrop-filter:blur(30px)}
+.avatar{background:linear-gradient(145deg,#28617b,#35305e);box-shadow:inset 0 1px rgba(255,255,255,.18)}
+.story-ring{background:linear-gradient(135deg,#a4f0ff,#7bcfff,#ad91ff)}
+.icon-btn:hover{background:rgba(194,231,255,.12);color:#dff8ff}
+@media(prefers-reduced-motion:no-preference){.glass,.message-bubble,.composer,.chat-row,.primary-btn{transition:background .25s,border-color .25s,box-shadow .25s,transform .25s}.sidebar,.chat-panel{animation:glass-arrive .65s cubic-bezier(.2,.8,.2,1) both}@keyframes glass-arrive{from{opacity:0;transform:translateY(8px) scale(.992)}to{opacity:1;transform:translateY(0) scale(1)}}}
+@media(max-width:650px){.sidebar,.chat-panel{border-radius:0}.glass{backdrop-filter:blur(30px) saturate(190%);-webkit-backdrop-filter:blur(30px) saturate(190%)}}
