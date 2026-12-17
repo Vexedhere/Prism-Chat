@@ -785,3 +785,16 @@ button,input,textarea { font:inherit; }
 .app-shell[data-theme="light"] .settings-nav>button{color:#657087!important}.app-shell[data-theme="light"] .settings-nav>button.active{background:#ecefff!important;color:#5968ca!important}
 .app-shell[data-theme="light"] .settings-intro,.app-shell[data-theme="light"] .settings-setting-row small{color:#8490a5!important}
 .app-shell[data-theme="light"] .settings-field input,.app-shell[data-theme="light"] .settings-field textarea{background:#f7f8fc!important;color:#263047!important;border-color:#e4e8f1!important}
+
+
+/* Message editing controls */
+.message-tools button { transition: background .16s ease, color .16s ease, transform .16s ease; }
+.message-tools button:hover { background: var(--accent-soft, rgba(132,108,232,.14)); color: var(--accent, #9c87f5); transform: translateY(-1px); }
+.message-edit-inline { display:grid; gap:8px; min-width:min(320px,70vw); }
+.message-edit-inline textarea { width:100%; min-height:76px; resize:vertical; border:1px solid var(--line,#343443); border-radius:10px; padding:10px 12px; color:inherit; background:rgba(127,127,127,.08); font:inherit; outline:none; }
+.message-edit-inline textarea:focus { border-color:var(--accent,#9c87f5); box-shadow:0 0 0 3px rgba(132,108,232,.12); }
+.message-edit-inline>div { display:flex; justify-content:flex-end; gap:7px; }
+.message-edit-inline button { border:1px solid var(--line,#343443); border-radius:8px; padding:6px 10px; background:transparent; color:inherit; font-size:11px; cursor:pointer; }
+.message-edit-inline button.edit-save { border-color:transparent; background:var(--accent,#8c73e8); color:white; font-weight:700; }
+.edited-label { margin-left:6px; color:var(--muted,#8b8b9c); font-size:10px; }
+.pinned-indicator { margin-left:5px; opacity:.7; }
