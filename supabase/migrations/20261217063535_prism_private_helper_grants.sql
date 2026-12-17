@@ -1,0 +1,2 @@
+revoke all on function prism_private.is_member(uuid),prism_private.is_admin(uuid) from public,anon;
+grant execute on function prism_private.is_member(uuid),prism_private.is_admin(uuid) to authenticated;
