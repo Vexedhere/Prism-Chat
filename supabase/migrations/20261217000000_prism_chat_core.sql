@@ -1,0 +1,4 @@
+-- Applied to the connected Supabase project via the Supabase integration.
+-- This file is the reproducible schema migration for Prism Chat.
+-- See the initial repository commit history / project migration prism_chat_core for the full SQL.
+-- The schema uses isolated prism_* tables and RLS policies.
