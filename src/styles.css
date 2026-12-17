@@ -4,3 +4,5 @@
 .story-ring.seen{background:#555665}
 
 .message-enter{animation:message-in .24s cubic-bezier(.2,.8,.2,1) both}.modal-enter{animation:modal-in .22s ease-out both}.toast-enter{animation:toast-in .2s ease-out both}@keyframes message-in{from{opacity:0;transform:translateY(9px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes modal-in{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}@keyframes toast-in{from{opacity:0;transform:translate(-50%,12px)}to{opacity:1;transform:translate(-50%,0)}}
+
+.message-bubble{position:relative}.heart-burst{position:absolute;z-index:2;left:50%;top:50%;font-size:64px;line-height:1;color:#ff83a8;text-shadow:0 5px 30px #ff4e8b80;pointer-events:none;animation:heart-burst .72s cubic-bezier(.18,.8,.25,1) both}@keyframes heart-burst{0%{opacity:0;transform:translate(-50%,-35%) scale(.2) rotate(-18deg)}35%{opacity:1;transform:translate(-50%,-70%) scale(1.25) rotate(8deg)}100%{opacity:0;transform:translate(-50%,-150%) scale(.8) rotate(0)}}@media(max-width:650px){.message-tools{opacity:1}}
