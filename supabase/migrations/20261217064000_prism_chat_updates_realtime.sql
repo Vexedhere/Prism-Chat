@@ -1,1 +1,0 @@
-do $$ begin alter publication supabase_realtime add table public.prism_chats; exception when duplicate_object then null; end $$;
