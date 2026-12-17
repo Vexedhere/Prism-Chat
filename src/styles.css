@@ -661,3 +661,42 @@ button,input,textarea { font:inherit; }
 .emoji-picker button:hover {background:#f1efff;transform:scale(1.12)}
 [data-theme="dark"] .emoji-picker {background:#211f2c;border-color:#3b384a;box-shadow:0 16px 45px #0008}
 [data-theme="dark"] .emoji-picker button:hover {background:#343047}
+
+/* Calls and collaborative whiteboard */
+.call-overlay,.prism-board-overlay{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:18px;background:#11121bcc;backdrop-filter:blur(14px)}
+.call-card{width:min(560px,100%);overflow:hidden;border:1px solid #e6e7eb;border-radius:24px;background:#fff;color:#252830;box-shadow:0 30px 100px #0004}
+.call-card>header,.prism-board>header{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid #eceef1}
+.call-card>header>div,.prism-board>header>div{display:flex;flex-direction:column;gap:4px}
+.call-card>header b,.prism-board>header b{font-size:14px}
+.call-card>header small,.prism-board>header small{font-size:10px;color:#858b96}
+.call-stage{height:340px;position:relative;display:grid;place-items:center;background:#171923;overflow:hidden}
+.remote-video{width:100%;height:100%;object-fit:cover}
+.local-video{position:absolute;right:16px;bottom:16px;width:112px;height:150px;object-fit:cover;border:2px solid #fff;border-radius:14px;background:#343643}
+.voice-call-avatar{display:flex;align-items:center;flex-direction:column;gap:12px;color:#fff}
+.voice-call-avatar .avatar{width:82px;height:82px;font-size:24px}
+.voice-call-avatar b{font-size:17px}
+.voice-call-avatar small{font-size:11px;color:#aeb1bd}
+.call-controls{display:flex;align-items:center;justify-content:center;gap:12px;padding:18px;background:#fff}
+.call-controls button{min-width:58px;height:54px;border:0;border-radius:15px;background:#f0f1f4;color:#444956;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.call-controls button small{font-size:9px}
+.call-controls .call-end{background:#fce8eb;color:#d6425a}
+.call-controls .call-accept{width:auto;padding:0 22px;background:#1b9b78;color:#fff;flex-direction:row;font-size:12px;font-weight:700}
+.call-controls .control-on{background:#fff0d8;color:#a66b16}
+.prism-board{width:min(1040px,100%);height:min(760px,94dvh);display:flex;flex-direction:column;overflow:hidden;border:1px solid #e6e7eb;border-radius:22px;background:#fff;box-shadow:0 30px 100px #0004}
+.prism-board>header{flex-shrink:0}
+.board-toolbar{display:flex;align-items:center;gap:7px;padding:10px 14px;border-bottom:1px solid #eceef1;flex-wrap:wrap}
+.board-toolbar>button{height:34px;min-width:34px;padding:0 9px;border:0;border-radius:9px;background:#f1f2f5;color:#5a606b;display:flex;align-items:center;justify-content:center;gap:5px}
+.board-toolbar>button.active{background:#eae7ff;color:#685bd0}
+.board-colors{display:flex;gap:7px;margin-left:8px}
+.board-colors button{width:19px;height:19px;border:2px solid #fff;outline:1px solid #ddd;border-radius:50%}
+.board-colors button.chosen{outline:2px solid #6f63df}
+.board-toolbar .board-clear{margin-left:auto;font-size:10px;color:#bd4d5e}
+.prism-board canvas{display:block;flex:1;min-height:0;width:100%;background:#fff;touch-action:none;cursor:crosshair}
+.prism-board footer{padding:9px 14px;border-top:1px solid #eceef1;color:#9096a0;font-size:9px}
+[data-theme="dark"] .call-card{background:#1b1c25;color:#f0f1f5;border-color:#353744}
+[data-theme="dark"] .call-card>header,[data-theme="dark"] .prism-board>header,[data-theme="dark"] .board-toolbar,[data-theme="dark"] .prism-board footer{border-color:#343642}
+[data-theme="dark"] .call-controls{background:#1b1c25}
+[data-theme="dark"] .call-controls button{background:#30313d;color:#eee}
+[data-theme="dark"] .call-controls .call-end{background:#542b35;color:#ff9aaa}
+[data-theme="dark"] .call-controls .call-accept{background:#167b61;color:#fff}
+@media(max-width:600px){.call-stage{height:55dvh;max-height:430px}.prism-board{height:96dvh;border-radius:15px}.board-toolbar{gap:4px;padding:8px}.board-toolbar>button{min-width:31px;padding:0 7px}.board-colors{gap:5px;margin-left:2px}.board-colors button{width:16px;height:16px}}
