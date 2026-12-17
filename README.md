@@ -2,20 +2,25 @@
 
 A real-time social messaging app built with React, TypeScript, Vite and Supabase.
 
-## Setup
-1. Copy `.env.example` to `.env.local`.
-2. Set `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` to your Supabase project URL and publishable key. Never use a service-role or secret key in the browser.
-3. Run `npm install` and `npm run dev`.
-4. In Supabase Auth settings, enable Google OAuth and configure the Google client credentials. Add your local and deployed app URLs to the redirect URL allow-list.
-5. Run the database migration in `supabase/migrations/20261217000000_prism_chat_core.sql` (already applied to the connected Supabase project).
-6. In Supabase Storage, the migration creates the public `prism-media` bucket with per-user upload paths.
+## Run locally
+1. Clone the repository and run `npm ci`.
+2. Run `npm run dev`.
+3. The app is already pointed at the dedicated Prism schema on the connected Supabase project. You can override the public browser configuration with `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` in `.env.local` if you want to use another Supabase project.
 
-## Features
-- Supabase email/password and Google OAuth authentication
-- Unique @username onboarding and searchable profiles
-- Real-time DMs and groups, presence, typing broadcasts, receipts and reactions
+## Supabase setup
+- The database migrations in `supabase/migrations` correspond to the migrations already applied to the connected Supabase project.
+- The app uses isolated `prism_*` tables and a dedicated `prism-media` Storage bucket; existing app tables are not reused.
+- Email/password auth is implemented with Supabase Auth.
+- To enable Google sign-in, configure Google as an Auth provider in Supabase Dashboard → Authentication → Sign In / Providers. Add your Google OAuth Client ID and Client Secret, then add the local and deployed app URLs to the Auth URL Configuration redirect allow-list.
+- The browser uses a Supabase publishable key only. Never put a service-role or secret key in frontend code.
+
+## Included
+- Email/password sign-up and login, Google OAuth entry point, unique @username onboarding, profile photo and bio
+- Search registered profiles by @username and open real one-to-one DMs
+- Realtime message sync, typing broadcasts, delivery/read receipts, reply quotes, image uploads, recorded voice notes and reactions
 - Stories with 24-hour expiry, views and story replies
-- Group admin controls and media uploads
-- Responsive glassmorphism UI
+- Group creation, member management, Admin roles and admin-only posting toggle
+- Online/last-seen updates, responsive mobile layout, animated dark liquid-glass interface and optional UI sounds
 
-Google OAuth must also be enabled in the Supabase dashboard. Browser keys are publishable/anon keys only.
+## Build
+`npm run build` runs TypeScript validation and creates the Vite production bundle.
