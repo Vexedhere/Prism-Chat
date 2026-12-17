@@ -9,7 +9,7 @@ A real-time social messaging app built with React, TypeScript, Vite and Supabase
 
 ## Supabase setup
 - The database migrations in `supabase/migrations` correspond to the migrations already applied to the connected Supabase project.
-- The app uses isolated `prism_*` tables and a dedicated `prism-media` Storage bucket; existing app tables are not reused.
+- The app uses isolated `prism_*` tables; existing app tables are not reused. Profile/story media uses `prism-media`, while chat attachments use the private `prism-chat-media` bucket with membership-based Storage RLS and signed URLs.
 - Email/password auth is implemented with Supabase Auth.
 - To enable Google sign-in, configure Google as an Auth provider in Supabase Dashboard → Authentication → Sign In / Providers. Add your Google OAuth Client ID and Client Secret, then add the local and deployed app URLs to the Auth URL Configuration redirect allow-list.
 - The browser uses a Supabase publishable key only. Never put a service-role or secret key in frontend code.
