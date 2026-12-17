@@ -29,4 +29,8 @@ jobs:
             git push
           fi
       - run: npm ci
+      - name: Report dependency advisories
+        run: |
+          npm audit --json > audit.json || true
+          node -e "const a=require('./audit.json'); for (const [name,v] of Object.entries(a.vulnerabilities||{})) console.log(name, v.severity, 'fix:', JSON.stringify(v.fixAvailable))"
       - run: npm run build
