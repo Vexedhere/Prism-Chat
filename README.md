@@ -24,3 +24,11 @@ A real-time social messaging app built with React, TypeScript, Vite and Supabase
 
 ## Build
 `npm run build` runs TypeScript validation and creates the Vite production bundle.
+
+
+## Voice and video calling
+- Calls use browser WebRTC for media and Supabase Realtime Broadcast for call signaling.
+- The app includes Google STUN servers for direct peer-to-peer connections. For reliable calls across mobile carriers, restrictive Wi-Fi and symmetric NAT, configure a TURN relay as well.
+- Set `VITE_TURN_URLS`, `VITE_TURN_USERNAME` and `VITE_TURN_CREDENTIAL` in Vercel → Project → Settings → Environment Variables (Production), then redeploy. `VITE_TURN_URLS` accepts a comma-separated list of TURN/TURNS URLs.
+- A free Metered Open Relay account currently advertises 20 GB of TURN relay usage per month; create your own credentials and keep them out of source control. See [Metered Open Relay](https://www.metered.ca/tools/openrelay/).
+- Calls require HTTPS, microphone/camera permission, an active internet connection, and both users online. A production call test must use two separate signed-in accounts on different devices or networks.
