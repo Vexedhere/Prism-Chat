@@ -10,12 +10,9 @@
   },
   "dependencies": {
     "@supabase/supabase-js": "2.89.0",
-    "framer-motion": "12.23.26",
     "lucide-react": "0.562.0",
     "react": "19.2.0",
-    "react-dom": "19.2.0",
-    "motion-dom": "12.23.28",
-    "motion-utils": "12.23.6"
+    "react-dom": "19.2.0"
   },
   "devDependencies": {
     "@types/react": "19.2.7",
