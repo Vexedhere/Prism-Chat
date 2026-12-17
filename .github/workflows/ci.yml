@@ -7,7 +7,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: prism-build-${{ github.ref }}
+  group: prism-build-v2-${{ github.ref }}
   cancel-in-progress: true
 jobs:
   build:
