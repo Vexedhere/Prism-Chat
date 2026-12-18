@@ -13,7 +13,7 @@ type RelationType='follow'|'close_friend'|'restricted'|'blocked';
 const initials=(s='?')=>s.split(' ').map(x=>x[0]).slice(0,2).join('').toUpperCase();
 const time=(s:string)=>new Date(s).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});
 const dateLabel=(s:string)=>{const d=new Date(s);return d.toDateString()===new Date().toDateString()?time(s):d.toLocaleDateString([],{month:'short',day:'numeric'});};
-function Avatar({profile,size='md',ring=false}:{profile?:Partial<Profile>|null;size?:'sm'|'md'|'lg';ring?:boolean}){return <div className={`avatar ${size} ${ring?'avatar-ring':''}`}>{profile?.avatar_url?<img src={profile.avatar_url} alt=""/>:initials(profile?.display_name||profile?.username||'P')}</div>}
+function Avatar({profile,size='md',ring=false}:{profile?:Partial<Profile>|null;size?:'sm'|'md'|'lg';ring?:boolean}){return <div className={`avatar ${size} ${ring?'avatar-ring':''}`} style={profile?.avatar_gradient!==undefined?{background:gradients[Number(profile.avatar_gradient)%gradients.length]}:undefined}>{profile?.avatar_url?<img src={profile.avatar_url} alt=""/>:initials(profile?.display_name||profile?.username||'P')}</div>}
 
 type BoardItem={id:string;kind:'path'|'note'|'rect'|'circle';points:{x:number;y:number}[];color:string;text?:string;width:number};
 function Whiteboard({chatId,onClose}:{chatId:string;onClose:()=>void}){
