@@ -1390,3 +1390,40 @@ body { background:var(--prism-bg)!important;color:var(--prism-text)!important; }
 @media(max-width:760px){.home-hero{min-height:280px;margin-bottom:34px}.home-hero-art{right:-42px;opacity:.38}.home-hero-copy{max-width:100%}.home-recent-grid{grid-template-columns:1fr}.home-footer{margin-top:30px}}
 @media(max-width:520px){.prism-home{padding:22px 16px 24px!important}.home-topline{margin-bottom:16px}.home-live{display:none}.home-hero{padding:25px 21px;border-radius:22px}.home-hero h2{font-size:39px!important;letter-spacing:-2.3px!important}.home-hero-art{right:-88px;opacity:.25}.home-hero-actions{flex-wrap:wrap}.home-section-head h3{font-size:20px}.home-empty-card{align-items:flex-start;flex-wrap:wrap}.home-empty-card button{margin-left:58px}.home-footer{gap:12px;flex-wrap:wrap;font-size:7px}}
 @media(prefers-reduced-motion:reduce){.home-recent-card{transition:none}}
+
+/* Invite friends + home quick actions */
+.invite-sidebar-button{width:100%;display:flex;align-items:center;gap:11px;padding:11px 12px;margin:0 0 10px;border:1px solid var(--line,#343044);border-radius:13px;background:linear-gradient(105deg,rgba(135,112,235,.15),rgba(255,255,255,.025));color:inherit;text-align:left;cursor:pointer;transition:.2s}
+.invite-sidebar-button:hover{border-color:#8f7ae8;background:rgba(135,112,235,.18);transform:translateY(-1px)}
+.invite-sidebar-button>span:first-child{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#907bfa25;color:#b7a7ff}
+.invite-sidebar-button>span:nth-child(2){display:grid;gap:3px;flex:1}
+.invite-sidebar-button b{font-size:11px}.invite-sidebar-button small{font-size:9px;color:var(--muted,#9994aa)}
+.invite-sidebar-button>svg{color:#a99aff}
+.home-tools{max-width:1000px;margin:0 auto 42px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:11px}
+.home-tools button{min-width:0;min-height:112px;padding:16px;display:flex;flex-direction:column;align-items:flex-start;gap:7px;text-align:left;border:1px solid #302d40;border-radius:16px;background:#171722;color:#f1eef9;cursor:pointer;transition:transform .18s,border-color .18s,background .18s}
+.home-tools button:hover{transform:translateY(-3px);border-color:#7163ad;background:#201e30}
+.home-tools button>span{width:34px;height:34px;display:grid;place-items:center;border-radius:11px;background:#9c89ff20;color:#b7a7ff}
+.home-tools b{font-size:11px}.home-tools small{color:#89859b;font-size:9px}
+.invite-modal{max-width:460px!important;text-align:center!important;padding:32px!important;overflow:hidden}
+.invite-modal h2{margin:12px 0 10px!important;font-size:36px!important;line-height:1.02!important;letter-spacing:-1.8px!important}
+.invite-modal h2 em{color:#a998ff;font-style:normal}
+.invite-modal>p{margin:0 auto 24px;max-width:330px;color:var(--muted,#999);font-size:12px;line-height:1.7}
+.invite-visual{height:106px;display:grid;place-items:center;position:relative;margin-bottom:16px}
+.invite-orbit{position:absolute;width:160px;height:65px;border:1px solid #9c8cff55;border-radius:50%;transform:rotate(-20deg);box-shadow:0 0 35px #947bff20}
+.invite-mark{width:68px;height:68px;display:grid;place-items:center;border-radius:23px;background:linear-gradient(145deg,#d8d0ff,#a18cff 60%,#7160df);color:#241d3b;font-size:42px;box-shadow:0 14px 35px #8e7aff45}
+.invite-link-label{margin:0 0 8px;text-align:left;color:#928ca7;font-size:8px;font-weight:800;letter-spacing:1.5px}
+.invite-link-box{display:flex;align-items:center;gap:8px;padding:7px 8px 7px 13px;border:1px solid #464057;border-radius:12px;background:#0b0b13;text-align:left}
+.invite-link-box span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#d9d4eb;font-size:11px}
+.invite-link-box button{width:34px;height:34px;display:grid;place-items:center;border:0;border-radius:9px;background:#9884f52a;color:#c4b8ff;cursor:pointer}
+.invite-share-main{width:100%;margin:13px 0 12px;display:flex;justify-content:center;align-items:center;gap:9px}
+.invite-share-options{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.invite-share-options button{min-width:0;min-height:40px;display:flex;align-items:center;justify-content:center;gap:6px;border:1px solid #373346;border-radius:10px;background:#ffffff06;color:inherit;font-size:9px;cursor:pointer}
+.invite-share-options button:hover{border-color:#8b7bca;background:#ffffff0d}
+.invite-share-options button span{font-size:14px}
+.invite-note{display:block;margin-top:17px;color:#858095;font-size:9px;line-height:1.6}
+[data-theme="light"] .home-tools button{background:#fff;border-color:#e8e5f0;color:#292638;box-shadow:0 7px 22px #28204408}
+[data-theme="light"] .home-tools button:hover{background:#faf9ff;border-color:#cfc5f5}
+[data-theme="light"] .invite-link-box{background:#f8f7fc;border-color:#e3dfef}
+[data-theme="light"] .invite-link-box span{color:#39354b}
+[data-theme="light"] .invite-share-options button{border-color:#e8e4f0;background:#fff;color:#39354b}
+@media(max-width:760px){.home-tools{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:30px}}
+@media(max-width:520px){.home-tools button{min-height:100px;padding:13px}.invite-modal{padding:25px 20px!important}.invite-modal h2{font-size:32px!important}.invite-share-options{grid-template-columns:1fr}}
