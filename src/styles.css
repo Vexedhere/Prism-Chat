@@ -1502,3 +1502,11 @@ body { background:var(--prism-bg)!important;color:var(--prism-text)!important; }
 .peer-profile-modal p{font-size:13px;line-height:1.6;color:#5f5a72}.peer-profile-modal small{display:block;color:#858197;margin:8px}
 :focus-visible{outline:3px solid #9b90ff!important;outline-offset:2px}
 @media(max-width:760px){.profile-live-preview{margin-bottom:16px}.peer-profile-modal{padding-left:18px;padding-right:18px}.security-subsection{padding:14px 0}}
+
+[data-theme="light"] .header-name-trigger{padding:0;border:0;background:transparent;color:#2d2942;font:700 15px Manrope,sans-serif;text-align:left;cursor:pointer}
+[data-theme="light"] .header-name-trigger:hover{color:#7262eb}
+[data-theme="light"] .presence-pill{border:1px solid #eae8f3}
+[data-theme="light"] .presence-pill.online{background:#eaf8f0;color:#218657}
+[data-theme="light"] .presence-pill.away{background:#fff5e8;color:#a66a1d}
+[data-theme="light"] .presence-pill.focus{background:#f1edff;color:#6d52c8}
+[data-theme="light"] .presence-pill.invisible{background:#f1f0f5;color:#858197}
