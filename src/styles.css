@@ -1662,7 +1662,7 @@ img,video,canvas{max-width:100%}
 .chat-row{transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
 .chat-row:hover{transform:translateX(3px);box-shadow:0 8px 24px #0002}
 .chat-row:active{transform:scale(.985)}
-.message-row{animation:prism-message-in .26s cubic-bezier(.2,.75,.25,1) both}
+.message-enter{animation:prism-message-in .32s cubic-bezier(.2,.75,.25,1) both}
 .message-bubble{transition:transform .18s ease,box-shadow .18s ease}
 .message-bubble:hover{transform:translateY(-1px);box-shadow:0 9px 26px #0002}
 .icon-btn,.primary-btn,.call-controls button,.board-toolbar>button{transition:transform .18s cubic-bezier(.2,.8,.2,1),background .2s ease,border-color .2s ease,box-shadow .2s ease,filter .2s ease}
@@ -1684,3 +1684,19 @@ input:focus-visible,textarea:focus-visible,select:focus-visible{outline:none;box
 button:focus-visible{outline:2px solid rgba(174,153,255,.8);outline-offset:3px}
 .app-aurora{animation:prism-float 12s ease-in-out infinite}
 @media(prefers-reduced-motion:reduce){.app-shell>.sidebar,.app-shell>.chat-panel,.message-row,.modal,.settings-window,.profile-modal,.peer-profile-modal,.feed-modal,.call-card,.prism-board,.app-aurora,.call-card:has(.voice-call-avatar) .voice-call-avatar,.call-accept{animation:none!important}.chat-row,.message-bubble,.icon-btn,.primary-btn,.call-controls button,.board-toolbar>button{transition:none!important}}
+
+
+/* Feed and profile surfaces share the same tactile motion language. */
+.feed-create,.feed-tabs button,.feed-tune,.follow-btn,.post-actions button,.profile-actions button,.profile-post-tile{transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s ease,background .2s ease,border-color .2s ease}
+.feed-create:hover,.feed-tune:hover,.follow-btn:hover,.profile-actions button:hover{transform:translateY(-2px)}
+.feed-create:active,.feed-tune:active,.follow-btn:active,.profile-actions button:active{transform:scale(.97)}
+.feed-tabs button{position:relative}
+.feed-tabs button:after{content:"";position:absolute;left:18%;right:18%;bottom:-1px;height:2px;border-radius:2px;background:linear-gradient(90deg,#9a82ff,#d78adf);transform:scaleX(0);transform-origin:center;transition:transform .24s ease}
+.feed-tabs button[aria-selected="true"]:after,.feed-tabs button.active:after{transform:scaleX(1)}
+.post-media{overflow:hidden}
+.post-media img,.post-media video,.profile-post-tile img,.profile-post-tile video{transition:transform .45s cubic-bezier(.2,.8,.2,1),filter .35s ease}
+.post-media:hover img,.post-media:hover video,.profile-post-tile:hover img,.profile-post-tile:hover video{transform:scale(1.025);filter:saturate(1.06)}
+.post-actions button:hover{transform:translateY(-2px) scale(1.04)}
+.profile-post-tile:hover{transform:translateY(-4px);box-shadow:0 14px 35px #0003}
+.feed-intro{animation:prism-card-in .5s cubic-bezier(.2,.75,.25,1) both}
+.post-author{animation:prism-message-in .28s ease both}
