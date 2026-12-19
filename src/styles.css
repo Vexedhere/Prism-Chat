@@ -1642,3 +1642,45 @@ img,video,canvas{max-width:100%}
 @media(prefers-reduced-motion:reduce){
  .app-shell *,.app-shell *:before,.app-shell *:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
+
+
+
+/* Prism motion system — subtle, quick, and consistent rather than decorative overload. */
+@keyframes prism-page-in{from{opacity:0;transform:translateY(10px) scale(.992)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes prism-card-in{from{opacity:0;transform:translateY(14px) scale(.985)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes prism-message-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes prism-modal-in{0%{opacity:0;transform:translateY(18px) scale(.97)}100%{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes prism-ring{0%{transform:scale(.78);opacity:.6}100%{transform:scale(1.75);opacity:0}}
+@keyframes prism-glow{0%,100%{box-shadow:0 0 0 0 rgba(154,130,255,0)}50%{box-shadow:0 0 0 7px rgba(154,130,255,.07)}}
+@keyframes prism-shimmer{0%{background-position:180% 0}100%{background-position:-180% 0}}
+@keyframes prism-float{0%,100%{transform:translate3d(0,0,0)}50%{transform:translate3d(0,-7px,0)}}
+.app-shell{isolation:isolate}
+.app-shell>.sidebar,.app-shell>.chat-panel{animation:prism-page-in .55s cubic-bezier(.2,.75,.25,1) both}
+.app-shell>.chat-panel{animation-delay:.07s}
+.brand-mark{transition:transform .35s cubic-bezier(.2,.8,.2,1),filter .35s ease}
+.brand-mark:hover{transform:rotate(-8deg) scale(1.08);filter:drop-shadow(0 0 14px #9a82ff70)}
+.chat-row{transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.chat-row:hover{transform:translateX(3px);box-shadow:0 8px 24px #0002}
+.chat-row:active{transform:scale(.985)}
+.message-row{animation:prism-message-in .26s cubic-bezier(.2,.75,.25,1) both}
+.message-bubble{transition:transform .18s ease,box-shadow .18s ease}
+.message-bubble:hover{transform:translateY(-1px);box-shadow:0 9px 26px #0002}
+.icon-btn,.primary-btn,.call-controls button,.board-toolbar>button{transition:transform .18s cubic-bezier(.2,.8,.2,1),background .2s ease,border-color .2s ease,box-shadow .2s ease,filter .2s ease}
+.icon-btn:hover,.primary-btn:hover,.call-controls button:hover,.board-toolbar>button:hover{transform:translateY(-2px);filter:brightness(1.09)}
+.icon-btn:active,.primary-btn:active,.call-controls button:active,.board-toolbar>button:active{transform:scale(.94)}
+.modal,.settings-window,.profile-modal,.peer-profile-modal,.feed-modal,.call-card,.prism-board{animation:prism-modal-in .34s cubic-bezier(.16,1,.3,1) both}
+.modal-backdrop,.settings-overlay,.profile-modal-backdrop,.peer-profile-backdrop,.call-overlay,.prism-board-overlay{animation:prism-page-in .22s ease both}
+.call-card{position:relative}
+.call-card:has(.voice-call-avatar) .voice-call-avatar{animation:prism-float 4s ease-in-out infinite}
+.call-card:has(.voice-call-avatar) .voice-call-avatar .avatar{position:relative;box-shadow:0 0 0 8px rgba(154,130,255,.07),0 0 55px rgba(154,130,255,.22)}
+.call-card:has(.voice-call-avatar) .voice-call-avatar .avatar:after{content:"";position:absolute;inset:-13px;border:1px solid rgba(172,153,255,.4);border-radius:50%;animation:prism-ring 2.1s ease-out infinite}
+.call-network-warning{display:flex;align-items:flex-start;gap:8px;padding:10px 16px;background:rgba(242,177,74,.11);border-bottom:1px solid rgba(242,177,74,.18);color:#f5d69c;font-size:11px;line-height:1.5}
+.call-network-warning span{flex:0 0 auto;font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:9px;padding:2px 6px;border-radius:5px;background:rgba(242,177,74,.16)}
+.call-controls .call-accept{animation:prism-glow 2.2s ease-in-out infinite}
+.stories-row button,.story-item,.feed-card,.post-card{transition:transform .24s ease,box-shadow .24s ease}
+.stories-row button:hover,.story-item:hover,.feed-card:hover,.post-card:hover{transform:translateY(-3px)}
+input,textarea,select{transition:border-color .2s ease,box-shadow .2s ease}
+input:focus-visible,textarea:focus-visible,select:focus-visible{outline:none;box-shadow:0 0 0 3px rgba(154,130,255,.17)}
+button:focus-visible{outline:2px solid rgba(174,153,255,.8);outline-offset:3px}
+.app-aurora{animation:prism-float 12s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.app-shell>.sidebar,.app-shell>.chat-panel,.message-row,.modal,.settings-window,.profile-modal,.peer-profile-modal,.feed-modal,.call-card,.prism-board,.app-aurora,.call-card:has(.voice-call-avatar) .voice-call-avatar,.call-accept{animation:none!important}.chat-row,.message-bubble,.icon-btn,.primary-btn,.call-controls button,.board-toolbar>button{transition:none!important}}
