@@ -1,0 +1,2 @@
+revoke all on function public.prism_create_dm(uuid),public.prism_create_group(text,text,uuid[]) from public,anon;
+grant execute on function public.prism_create_dm(uuid),public.prism_create_group(text,text,uuid[]) to authenticated;
