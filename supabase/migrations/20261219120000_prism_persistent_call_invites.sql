@@ -49,3 +49,6 @@ do $$ begin
   alter publication supabase_realtime add table public.prism_call_invites;
 exception when duplicate_object then null; when undefined_object then null;
 end $$;
+
+-- Refresh PostgREST so the app can see the newly created table immediately.
+notify pgrst, 'reload schema';
